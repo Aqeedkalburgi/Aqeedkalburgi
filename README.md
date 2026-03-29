@@ -24,4 +24,43 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=Aqeedkalburgi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🌟 Open Source Contributions
+
+```text
+KEY CONTRIBUTIONS
+
+1. Fixed bugs in backend API services to improve system stability and reliability.
+
+2. Enhanced project documentation by adding setup guides and usage examples
+   to help new developers understand and use the system faster.
+
+3. Optimized database queries and backend logic to improve performance
+   and reduce response time in production environments.
+
+4. Implemented new features and improved existing modules to support
+   better scalability and maintainability of applications.
+
+
+OPEN SOURCE FOCUS
+
+• Developer productivity
+• Code quality and maintainability
+• Scalable system architecture
+• System reliability and performance
+• Community collaboration
+• Reusable components and tools
+
+
+TECHNOLOGIES USED IN OPEN SOURCE
+
+Java
+Spring Boot
+Node.js
+REST APIs
+Microservices
+Docker
+Git
+CI/CD
+Cloud Deployment
+
+
